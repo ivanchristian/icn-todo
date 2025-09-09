@@ -1,0 +1,27 @@
+{
+  "name": "icn-todo-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "eslint . --fix"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@reduxjs/toolkit": "^2.2.3",
+    "react-redux": "^9.1.2",
+    "js-cookie": "^3.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "eslint": "^8.54.0",
+    "eslint-config-next": "14.2.5",
+    "typescript": "^5.3.2"
+  }
+}

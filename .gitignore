@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+npm-debug.log*
+
+# Build output
+.next/
+dist/
+build/
+
+# Env
+.env
+.env.local
